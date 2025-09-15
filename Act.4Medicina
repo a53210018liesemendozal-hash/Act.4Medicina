@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title> Formulario: La medicina </title>
+  </head>
+  <body>
+    <h2>Formulario de Contacto</h2>
+    
+    <form action="procesar.php" method="post">
+      
+      <!-- Nombre -->
+      <label for="nombre">Nombre:</label><br>
+      <input type="text" id="nombre" name="nombre" required><br><br>
+      
+      <!-- Correo -->
+      <label for="email">Correo electrónico:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <!-- Intereses -->
+      <label>:</label><br>
+      <label>¿Qué es la medicina?:</label><br>
+      <input type="checkbox" id="Opción_1" name="¿Qué es la medicina?" value="Opción_1">
+      <label for="Opción_1">Ciencia y practica dedicada a prevenir, diagnosticar, tratar y curar enfermedades y afecciones del cuerpo humano. </label><br>
+      <input type="checkbox" id="Opción_2" name="¿Qué es la medicina?" value="Opción_2">
+      <label for="Opción_2">Ciencia que estudia y monitorea el crecimiento de las plantas para su debido desarrollo, manteniendo el planeta saludable y monitoreado.</label><br><br>
+      <input type="checkbox" id="Opción_3" name="¿Qué es la medicina?" value="Opción_3">
+      <label for="Opción_3">Es cuando lanzas un objeto a cierta velocidad y calculas su velocidad potenciada y determinas a que velocidad va.</label><br>
+  
+        <img src="https://www.cibernos.com/hubfs/que-es-la-gestion-de-la-medicina-del-trabajo-y-por-que-la-necesitas.jpg"
+        <p> Dato curioso: La cantidad de hierro que contiene el cuerpo es suficiente para fabricar un clavo pequeño, mientras que el azúcar puede llenar una jarra pequeña. </p>
+
+           <!-- Intereses -->
+      <label>¿Cuál es su importancia?:</label><br>
+      <input type="checkbox" id="Opción_1" name="¿Cuál es su importancia?" value="Opción_1">
+      <label for="Opción_1">Apoyar a los influencers a difundir temas de interes con el mundo e informar a todos. </label><br>
+      <input type="checkbox" id="Opción_2" name="¿Cuál es su importancia?" value="Opción_2">
+      <label for="Opción_2">Busca curar la enfermedad y restituir el estado de bienestar y normalidad funcional del paciente.</label><br><br>
+      <input type="checkbox" id="Opción_3" name="¿Cuál es su importancia?" value="Opción_3">
+      <label for="Opción_3">Comprender la gravedad que existe en el planeta y su funcionamiento.</label><br>
+     
+ <img src="https://www.nosequeestudiar.net/site/assets/files/1695520/medicina-medico-estetoscopio.jpg"
+        <p> Dato curioso: Dormir menos de siete horas diarias o más de nueve horas puede reducir la esperanza de vida. </p>
+
+           <!-- Intereses -->
+      <label>¿Cuáles son las ramas de la medicina?:</label><br>
+      <input type="checkbox" id="Opción_1" name="¿Cuáles son las ramas de la medicina?" value="Opción_1">
+      <label for="Opción_1">Psicología, cardiología, pediatía, cirugía plástica, oncología, entre otros. </label><br>
+      <input type="checkbox" id="Opción_2" name="¿Cuáles son las ramas de la medicina?" value="Opción_2">
+      <label for="Opción_2">Mecánica cuántica, relatividad, redes sociales, entre otros.</label><br><br>
+      <input type="checkbox" id="Opción_3" name="¿Cuáles son las ramas de la medicina?" value="Opción_3">
+      <label for="Opción_3">No tiene ramas, es única.</label><br>
+     
+      <img src="https://www.ulatina.ac.cr/sites/default/files/inline-images/01-Blog-UL-17.png"
+        <p> Dato curioso: El corazón puede continuar latiendo fuera del cuerpo si recibe suficiente oxígeno.</p>
+
+         <!-- Intereses -->
+      <label>Para estudiar medicina, ¿qué necesitas tener?:</label><br>
+      <input type="checkbox" id="Opción_1" name="Para estudiar medicina, ¿qué necesitas tener?" value="Opción_1">
+      <label for="Opción_1">Ética, tolerancia a la sangre, paciencia, disciplina, resiliencia, constancia, dedicación, entre otros. </label><br>
+      <input type="checkbox" id="Opción_2" name="Para estudiar medicina, ¿qué necesitas tener?" value="Opción_2">
+      <label for="Opción_2">Saber programar computadoras, saber exponer, ser reservado, relajarse, entre más.</label><br><br>
+      <input type="checkbox" id="Opción_3" name="Para estudiar medicina, ¿qué necesitas tener?" value="Opción_3">
+      <label for="Opción_3">No necesitas nada porque todos pueden estudiar medicina sin importar qué.</label><br>
+     
+      <!-- País -->
+      <label for="pais">País:</label><br>
+      <select id="pais" name="pais">
+        <option value="mexico">México</option>
+        <option value="argentina">Argentina</option>
+        <option value="colombia">Colombia</option>
+        <option value="otros">Otros</option>
+      </select><br><br>
+      
+      <!-- Mensaje -->
+      <label for="mensaje">Mensaje:</label><br>
+      <textarea id="mensaje" name="mensaje" rows="4" cols="40"></textarea><br><br>
+      
+      <!-- Botones -->
+      <input type="submit" value="Enviar">
+      <input type="reset" value="Limpiar">
+      
+    </form>
+  </body>
+
+</html>
+
+      <!-- Botones -->
+      <input type="submit" value="Enviar">
+      <input type="reset" value="Limpiar">
+      
+    </form>
+  </body>
+
+</html>
